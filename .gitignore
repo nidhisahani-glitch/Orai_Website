@@ -1,0 +1,7 @@
+node_modules
+dist
+assets
+TEAM_IMAGES
+tsconfig.tsbuildinfo
+.DS_Store
+orai-video.mp4
